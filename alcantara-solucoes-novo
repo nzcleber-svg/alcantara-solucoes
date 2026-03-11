@@ -1,10 +1,14 @@
-import { Card, CardContent } from "@/components/ui/card"; import { Button } from "@/components/ui/button"; import { Phone, Wrench, Paintbrush, Zap, MapPin, Image } from "lucide-react"; import { motion } from "framer-motion";
+import { Card, CardContent } from "@/components/ui/card"; import { Button } from "@/components/ui/button"; import { Phone, Wrench, Paintbrush, Zap, MapPin, Star } from "lucide-react"; import { motion } from "framer-motion";
 
 export default function AlcantaraSite() { return ( <main className="min-h-screen bg-black text-white">
 
 {/* HEADER */}
   <header className="flex items-center justify-between p-6 max-w-6xl mx-auto">
-    <h1 className="text-3xl font-bold text-yellow-400">Alcântara Soluções</h1>
+    <div>
+      <h1 className="text-3xl font-bold text-yellow-400">Alcântara Soluções</h1>
+      <p className="text-sm text-gray-400">Elétrica • Pintura • Manutenção</p>
+    </div>
+
     <a href="https://wa.me/5511985534764">
       <Button className="bg-yellow-400 text-black hover:bg-yellow-300">
         <Phone className="mr-2" /> WhatsApp
@@ -24,8 +28,8 @@ export default function AlcantaraSite() { return ( <main className="min-h-screen
     </motion.h2>
 
     <p className="text-lg text-gray-300 mb-8">
-      Elétrica, pintura e manutenção residencial e comercial com qualidade,
-      segurança e atendimento profissional.
+      Atendimento profissional em elétrica, pintura e manutenção
+      residencial e comercial com segurança e qualidade.
     </p>
 
     <a href="https://wa.me/5511985534764">
@@ -43,8 +47,8 @@ export default function AlcantaraSite() { return ( <main className="min-h-screen
         <Zap className="mx-auto mb-4 text-yellow-400" size={40} />
         <h3 className="text-xl font-semibold mb-2">Serviços Elétricos</h3>
         <p className="text-gray-400">
-          Instalações elétricas, montagem de quadros de distribuição,
-          troca de disjuntores e manutenção.
+          Instalações elétricas, quadros de distribuição,
+          troca de disjuntores e manutenção elétrica.
         </p>
       </CardContent>
     </Card>
@@ -54,8 +58,8 @@ export default function AlcantaraSite() { return ( <main className="min-h-screen
         <Paintbrush className="mx-auto mb-4 text-yellow-400" size={40} />
         <h3 className="text-xl font-semibold mb-2">Pintura</h3>
         <p className="text-gray-400">
-          Pintura residencial e comercial com acabamento profissional
-          e materiais de qualidade.
+          Pintura residencial e comercial com acabamento
+          profissional e materiais de qualidade.
         </p>
       </CardContent>
     </Card>
@@ -65,82 +69,123 @@ export default function AlcantaraSite() { return ( <main className="min-h-screen
         <Wrench className="mx-auto mb-4 text-yellow-400" size={40} />
         <h3 className="text-xl font-semibold mb-2">Manutenção Geral</h3>
         <p className="text-gray-400">
-          Pequenos reparos, manutenção residencial e comercial para manter
-          tudo funcionando perfeitamente.
+          Pequenos reparos e manutenção geral
+          para residências e empresas.
         </p>
       </CardContent>
     </Card>
 
   </section>
 
-  {/* GALERIA */}
-  <section className="max-w-6xl mx-auto py-16 px-6">
+  {/* DIFERENCIAIS */}
+  <section className="max-w-6xl mx-auto py-16 px-6 text-center">
 
-    <h2 className="text-3xl font-bold text-yellow-400 text-center mb-10">
-      Trabalhos Realizados
+    <h2 className="text-3xl font-bold text-yellow-400 mb-10">
+      Por que escolher a Alcântara Soluções
     </h2>
 
-    <div className="grid md:grid-cols-3 gap-6">
+    <div className="grid md:grid-cols-3 gap-8 text-gray-300">
 
-      <div className="bg-neutral-900 rounded-2xl p-10 flex items-center justify-center">
-        <Image size={40} className="text-yellow-400" />
+      <div>
+        <h3 className="text-xl font-semibold mb-2">Profissionalismo</h3>
+        <p>Serviços realizados com responsabilidade e segurança.</p>
       </div>
 
-      <div className="bg-neutral-900 rounded-2xl p-10 flex items-center justify-center">
-        <Image size={40} className="text-yellow-400" />
+      <div>
+        <h3 className="text-xl font-semibold mb-2">Qualidade</h3>
+        <p>Utilizamos materiais de qualidade e boas práticas.</p>
       </div>
 
-      <div className="bg-neutral-900 rounded-2xl p-10 flex items-center justify-center">
-        <Image size={40} className="text-yellow-400" />
+      <div>
+        <h3 className="text-xl font-semibold mb-2">Atendimento Rápido</h3>
+        <p>Atendimento ágil em São Paulo e região.</p>
       </div>
 
     </div>
 
   </section>
 
-  {/* SOBRE */}
-  <section className="max-w-4xl mx-auto text-center py-16 px-6">
+  {/* AVALIAÇÕES */}
+  <section className="bg-neutral-900 py-16 px-6">
 
-    <h2 className="text-3xl font-bold text-yellow-400 mb-4">
-      Sobre a Empresa
+    <h2 className="text-3xl font-bold text-yellow-400 text-center mb-10">
+      Avaliações de Clientes
     </h2>
 
-    <p className="text-gray-300">
-      A Alcântara Soluções atua em São Paulo oferecendo serviços de
-      elétrica, pintura e manutenção com qualidade e responsabilidade.
-      Nosso objetivo é atender cada cliente com profissionalismo
-      e resolver os problemas com eficiência.
-    </p>
+    <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+
+      <Card className="bg-black border border-neutral-800">
+        <CardContent className="p-6">
+          <div className="flex mb-2">
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+          </div>
+          <p className="text-gray-400">
+            "Excelente serviço elétrico. Muito profissional e rápido." 
+          </p>
+        </CardContent>
+      </Card>
+
+      <Card className="bg-black border border-neutral-800">
+        <CardContent className="p-6">
+          <div className="flex mb-2">
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+          </div>
+          <p className="text-gray-400">
+            "Recomendo. Fez a manutenção elétrica da minha casa." 
+          </p>
+        </CardContent>
+      </Card>
+
+      <Card className="bg-black border border-neutral-800">
+        <CardContent className="p-6">
+          <div className="flex mb-2">
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+            <Star className="text-yellow-400" />
+          </div>
+          <p className="text-gray-400">
+            "Ótimo profissional. Trabalho bem feito e preço justo." 
+          </p>
+        </CardContent>
+      </Card>
+
+    </div>
 
   </section>
 
   {/* CONTATO */}
-  <section className="bg-neutral-900 py-16 px-6 text-center">
+  <section className="py-16 px-6 text-center">
 
     <h2 className="text-3xl font-bold text-yellow-400 mb-6">
       Entre em Contato
     </h2>
 
-    <div className="flex flex-col items-center gap-4">
+    <p className="flex items-center justify-center gap-2 text-gray-300 mb-6">
+      <MapPin /> São Paulo - SP
+    </p>
 
-      <p className="flex items-center gap-2 text-gray-300">
-        <MapPin /> São Paulo - SP
-      </p>
-
-      <a href="https://wa.me/5511985534764">
-        <Button className="bg-yellow-400 text-black text-lg hover:bg-yellow-300">
-          <Phone className="mr-2" /> WhatsApp 11 98553-4764
-        </Button>
-      </a>
-
-    </div>
+    <a href="https://wa.me/5511985534764">
+      <Button className="bg-yellow-400 text-black text-lg hover:bg-yellow-300">
+        <Phone className="mr-2" /> WhatsApp 11 98553-4764
+      </Button>
+    </a>
 
   </section>
 
-  {/* BOTÃO WHATSAPP FLUTUANTE */}
+  {/* BOTÃO FLUTUANTE */}
   <a
     href="https://wa.me/5511985534764"
-    className="fixed bottom-6 right-6 bg-yellow-400 text-black px-5 py-3 rounded-full font-semibold shadow-lg"
+    className="fixed bottom-6 right-6 bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold shadow-lg"
   >
     WhatsApp
   </a>
