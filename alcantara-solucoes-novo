@@ -1,0 +1,155 @@
+import { Card, CardContent } from "@/components/ui/card"; import { Button } from "@/components/ui/button"; import { Phone, Wrench, Paintbrush, Zap, MapPin, Image } from "lucide-react"; import { motion } from "framer-motion";
+
+export default function AlcantaraSite() { return ( <main className="min-h-screen bg-black text-white">
+
+{/* HEADER */}
+  <header className="flex items-center justify-between p-6 max-w-6xl mx-auto">
+    <h1 className="text-3xl font-bold text-yellow-400">Alcântara Soluções</h1>
+    <a href="https://wa.me/5511985534764">
+      <Button className="bg-yellow-400 text-black hover:bg-yellow-300">
+        <Phone className="mr-2" /> WhatsApp
+      </Button>
+    </a>
+  </header>
+
+  {/* HERO */}
+  <section className="text-center py-20 px-6 max-w-5xl mx-auto">
+    <motion.h2
+      initial={{ opacity: 0, y: 30 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6 }}
+      className="text-4xl md:text-5xl font-bold mb-6"
+    >
+      Serviços Profissionais em São Paulo
+    </motion.h2>
+
+    <p className="text-lg text-gray-300 mb-8">
+      Elétrica, pintura e manutenção residencial e comercial com qualidade,
+      segurança e atendimento profissional.
+    </p>
+
+    <a href="https://wa.me/5511985534764">
+      <Button className="bg-yellow-400 text-black text-lg hover:bg-yellow-300">
+        <Phone className="mr-2" /> Solicitar Orçamento
+      </Button>
+    </a>
+  </section>
+
+  {/* SERVIÇOS */}
+  <section className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 p-6">
+
+    <Card className="rounded-2xl shadow-xl bg-neutral-900 border border-neutral-800">
+      <CardContent className="p-6 text-center">
+        <Zap className="mx-auto mb-4 text-yellow-400" size={40} />
+        <h3 className="text-xl font-semibold mb-2">Serviços Elétricos</h3>
+        <p className="text-gray-400">
+          Instalações elétricas, montagem de quadros de distribuição,
+          troca de disjuntores e manutenção.
+        </p>
+      </CardContent>
+    </Card>
+
+    <Card className="rounded-2xl shadow-xl bg-neutral-900 border border-neutral-800">
+      <CardContent className="p-6 text-center">
+        <Paintbrush className="mx-auto mb-4 text-yellow-400" size={40} />
+        <h3 className="text-xl font-semibold mb-2">Pintura</h3>
+        <p className="text-gray-400">
+          Pintura residencial e comercial com acabamento profissional
+          e materiais de qualidade.
+        </p>
+      </CardContent>
+    </Card>
+
+    <Card className="rounded-2xl shadow-xl bg-neutral-900 border border-neutral-800">
+      <CardContent className="p-6 text-center">
+        <Wrench className="mx-auto mb-4 text-yellow-400" size={40} />
+        <h3 className="text-xl font-semibold mb-2">Manutenção Geral</h3>
+        <p className="text-gray-400">
+          Pequenos reparos, manutenção residencial e comercial para manter
+          tudo funcionando perfeitamente.
+        </p>
+      </CardContent>
+    </Card>
+
+  </section>
+
+  {/* GALERIA */}
+  <section className="max-w-6xl mx-auto py-16 px-6">
+
+    <h2 className="text-3xl font-bold text-yellow-400 text-center mb-10">
+      Trabalhos Realizados
+    </h2>
+
+    <div className="grid md:grid-cols-3 gap-6">
+
+      <div className="bg-neutral-900 rounded-2xl p-10 flex items-center justify-center">
+        <Image size={40} className="text-yellow-400" />
+      </div>
+
+      <div className="bg-neutral-900 rounded-2xl p-10 flex items-center justify-center">
+        <Image size={40} className="text-yellow-400" />
+      </div>
+
+      <div className="bg-neutral-900 rounded-2xl p-10 flex items-center justify-center">
+        <Image size={40} className="text-yellow-400" />
+      </div>
+
+    </div>
+
+  </section>
+
+  {/* SOBRE */}
+  <section className="max-w-4xl mx-auto text-center py-16 px-6">
+
+    <h2 className="text-3xl font-bold text-yellow-400 mb-4">
+      Sobre a Empresa
+    </h2>
+
+    <p className="text-gray-300">
+      A Alcântara Soluções atua em São Paulo oferecendo serviços de
+      elétrica, pintura e manutenção com qualidade e responsabilidade.
+      Nosso objetivo é atender cada cliente com profissionalismo
+      e resolver os problemas com eficiência.
+    </p>
+
+  </section>
+
+  {/* CONTATO */}
+  <section className="bg-neutral-900 py-16 px-6 text-center">
+
+    <h2 className="text-3xl font-bold text-yellow-400 mb-6">
+      Entre em Contato
+    </h2>
+
+    <div className="flex flex-col items-center gap-4">
+
+      <p className="flex items-center gap-2 text-gray-300">
+        <MapPin /> São Paulo - SP
+      </p>
+
+      <a href="https://wa.me/5511985534764">
+        <Button className="bg-yellow-400 text-black text-lg hover:bg-yellow-300">
+          <Phone className="mr-2" /> WhatsApp 11 98553-4764
+        </Button>
+      </a>
+
+    </div>
+
+  </section>
+
+  {/* BOTÃO WHATSAPP FLUTUANTE */}
+  <a
+    href="https://wa.me/5511985534764"
+    className="fixed bottom-6 right-6 bg-yellow-400 text-black px-5 py-3 rounded-full font-semibold shadow-lg"
+  >
+    WhatsApp
+  </a>
+
+  {/* FOOTER */}
+  <footer className="text-center py-6 text-gray-500 text-sm">
+    © {new Date().getFullYear()} Alcântara Soluções - Todos os direitos reservados
+  </footer>
+
+</main>
+
+); }
